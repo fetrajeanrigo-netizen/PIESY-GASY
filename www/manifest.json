@@ -1,0 +1,9 @@
+{
+  "name": "Piesy Gasy",
+  "short_name": "Piesy Gasy",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#1d4ed8",
+  "icons": []
+}
