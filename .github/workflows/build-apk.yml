@@ -34,9 +34,11 @@ jobs:
 
       - name: Build debug APK
         run: |
+          echo "org.gradle.java.home=$JAVA_HOME" >> android/gradle.properties
+          java -version
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew assembleDebug --no-daemon -Dorg.gradle.jvmargs="-Xmx2g"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
